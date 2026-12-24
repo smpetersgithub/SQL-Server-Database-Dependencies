@@ -17,7 +17,7 @@ This documentation introduces the `sys.sql_expression_dependencies` catalog view
 
 The accompanying scripts provide reproducible examples involving tables, views, stored procedures, functions, triggers, constraints, indexes, statistics, types, XML schema collections, partition functions, and other SQL Server features. Later sections use these relationships to construct object-dependency and foreign-key paths.
 
-[🐙 The documentation and example scripts are available in the GitHub repository.](https://github.com/smpetersgithub/AdvancedSQLPuzzles/tree/main/Database%20Articles/Database%20Dependencies/)
+[🐙 The documentation and example scripts are available in the GitHub repository.](https://github.com/smpetersgithub/SQL-Server-Database-Dependencies/tree/main/Database%20Dependencies)
 
 ---
 
