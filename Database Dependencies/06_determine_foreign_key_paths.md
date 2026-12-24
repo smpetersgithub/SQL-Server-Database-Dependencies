@@ -13,9 +13,9 @@
 
 # Determine Foreign Key Paths
 
-[🐙 The documentation and example scripts are available in the GitHub repository.](https://github.com/smpetersgithub/AdvancedSQLPuzzles/tree/main/Database%20Articles/Database%20Dependencies/)
+[🐙 The documentation and example scripts are available in the GitHub repository.](https://github.com/smpetersgithub/SQL-Server-Database-Dependencies/tree/main/Database%20Dependencies)
 
-[🔍 The script used to determine foreign-key paths is available here.](https://github.com/smpetersgithub/AdvancedSQLPuzzles/blob/main/Database%20Articles/Database%20Dependencies/SQL%20Scripts/Additional%20SQL%20Scripts/06_Determine_Foreign_Key_Paths.sql)
+[🔍 The script used to determine foreign-key paths is available here.](https://github.com/smpetersgithub/SQL-Server-Database-Dependencies/blob/main/Database%20Dependencies/SQL%20Scripts/Additional%20SQL%20Scripts/06_Determine_Foreign_Key_Paths.sql)
 
 ---
 
