@@ -13,7 +13,7 @@
 
 # Database Dependency Analysis
 
-[🐙 The documentation and example scripts can be found in the GitHub repository.](https://github.com/smpetersgithub/AdvancedSQLPuzzles/tree/main/Database%20Articles/Database%20Dependencies/)
+[🐙 The documentation and example scripts can be found in the GitHub repository.](https://github.com/smpetersgithub/SQL-Server-Database-Dependencies/tree/main/Database%20Dependencies)
 
 Next, we'll analyze the dependency metadata reported by the `sys.sql_expression_dependencies` catalog view, based on the examples from the previous walkthrough.
 
